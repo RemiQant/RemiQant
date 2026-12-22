@@ -1,7 +1,6 @@
 ## Hi there, I'm Raymond 👋 
 
 I'm an **Artificial Intelligence undergraduate at Binus University**.  
-I'm passionate about building backend systems and exploring low-level programming.
 
 ---
 
@@ -19,19 +18,7 @@ I'm passionate about building backend systems and exploring low-level programmin
 </p>
 
 ---
-
-### 📈 Problem Solving & Platforms
-I enjoy practicing competitive programming to keep my logic sharp.
-
-<p align="left">
-  <a href="https://leetcode.com/u/Remion/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://codeforces.com/profile/Remi.Qant">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-</p>
-
+
 ### 🤝 Connect with Me
 
 <p align="left">
